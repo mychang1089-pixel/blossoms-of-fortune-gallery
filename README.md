@@ -8,15 +8,16 @@ https://mychang1089-pixel.github.io/blossoms-of-fortune-gallery/
 
 ## What is on the page
 
-- **Full-Color Inspiration Gallery** — four designs colored in the traditional palette, with coloring notes
+- **Full-Color Inspiration Gallery** — all 40 designs colored in the traditional palette, grouped by the book's five chapters; click any picture for a larger view with its meaning, coloring notes and traditional tones used (1 / 40 – 40 / 40, prev / next)
 - **The Traditional Six-Color Palette** — celadon green, vermilion, indigo, ochre gold, paper white, ink black
-- **40 Designs & Their Meanings** — all five chapters and all forty designs with their symbolic meanings
 - **English / 한국어** language toggle (English by default)
 
 ## Files
 
 - `index.html` — the whole page: markup, styles, script and web fonts (Cinzel, Cormorant, Noto Serif KR subset — all SIL Open Font License) are inlined so it loads as one file
-- `images/` — optimized JPEGs of the four colored examples and a dancheong border band
+- `images/sample-01.jpg` … `sample-40.jpg` — optimized 864×1152 progressive JPEGs of the 40 colored examples (no EXIF, no personal data)
+- `images/dancheong-band.jpg` — decorative dancheong border band
+- `README.md`
 
 The page is static and has no tracking, cookies, external requests or personal data.
 
